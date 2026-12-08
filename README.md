@@ -26,9 +26,18 @@
 
 ![软件库](assets/screenshot.png)
 
+## 下载
+
+不想装 Python 的话，直接到 [Releases](../../releases) 下载单文件绿色版：
+
+- 最新版：[v0.1.0](https://github.com/zjpylh0418/GitHubUpdater/releases/tag/v0.1.0)
+- 文件名：`GitHubUpdater.exe`（11 MB 左右，双击即用，无需安装）
+
+> GitHub 的 Release 附件名不支持中文，所以线上文件叫 `GitHubUpdater.exe`，下载后可以自行改名。
+
 ## 使用
 
-1. 双击 `GitHub软件管家.exe`（或源码运行 `python main.py`）。
+1. 双击 `GitHubUpdater.exe`（或源码运行 `python main.py`）。
 2. 点「添加软件」，粘贴仓库地址，例如 `GopeedLab/gopeed`。
 3. 列表里会显示当前版本与最新版本，点「下载安装」或「更新」。
 4. 想退回旧版本时点「回滚」，选择要恢复的版本。
